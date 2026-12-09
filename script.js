@@ -1,9 +1,9 @@
 const portraits = {
   einstein: "https://upload.wikimedia.org/wikipedia/commons/2/28/Albert_Einstein_Head_cleaned.jpg",
-  galileo: "https://www.meisterdrucke.at/kunstwerke/1260px/Justus%20Sustermans%20-%20Portrait%20of%20Galileo%20Galilei%20%281564-1642%29%20%20-%20%28MeisterDrucke-158535%29.jpg",
+  galileo: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
   popov: "https://www.so-ups.ru/fileadmin/news_import/16031859.jpg",
   lomonosov: "https://www.thefamouspeople.com/profiles/images/mikhail-lomonosov-3.jpg",
-  mendeleev: "https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/02/08/13/DmitriMendeleev.jpg?auto=webp&quality=75&width=1200",
+  mendeleev: "https://upload.wikimedia.org/wikipedia/commons/a/af/Dmitri_Mendeleev.jpg",
   tsiolkovsky: "https://kosmosnews.fr/wp-content/uploads/2022/09/Tsiolkovsky-Konstantin-Hor_03-standard-width-2000px-768x605.jpg",
   kurchatov: "https://avatars.mds.yandex.net/get-entity_search/5504037/931019008/S600xU_2x",
 
