@@ -18,7 +18,7 @@
 
 ## Версия
 
-**1.2.7**
+**1.2.8**
 
 ## Разработчики
 
@@ -52,3 +52,9 @@
 - Евклид — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euclid_Wellcome_M0004267.jpg), Wellcome Collection, CC BY 4.0.
 - Николай Лобачевский — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikolai_Lobachevsky.jpg), Public Domain Mark.
 - Фалес Милетский — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thales_of_Miletus.jpg), Public Domain.
+
+
+## Обновление ссылок на портреты (1.2.8)
+
+- Галилео Галилей — заменена недоступная при проверке прямая ссылка на MeisterDrucke на оригинальный файл Wikimedia Commons: [портрет Юстуса Сустерманса, 1636](https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg). Изображение идентифицировано как портрет Галилея; репродукция общественного достояния.
+- Дмитрий Менделеев — заменена недоступная при проверке прямая ссылка на The Independent на портрет из Wikimedia Commons: [Dmitri Mendeleev.jpg](https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg). Страница файла подписана как фотография Менделеева; условия использования и атрибуция указаны на странице Commons.
